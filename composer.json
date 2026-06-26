@@ -1,0 +1,9 @@
+{
+  "name": "local/insecure-php",
+  "description": "Test repository with an intentionally vulnerable Composer dependency.",
+  "type": "project",
+  "require": {
+    "php": ">=7.4",
+    "symfony/http-foundation": "2.7.0"
+  }
+}
