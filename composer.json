@@ -4,6 +4,6 @@
   "type": "project",
   "require": {
     "php": ">=7.4",
-    "symfony/http-foundation": "2.7.0"
+    "symfony/http-foundation": "^5.4.50"
   }
 }
